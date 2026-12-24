@@ -12,4 +12,4 @@
 - 🌐 [360°-JEPA](https://arxiv.org/abs/2612.22573) 从一个简单的问题出发。相机换了个朝向，画面中的同一个点，模型还认得出来吗？
 - ⚡ [Fast-JEPA](https://arxiv.org/abs/2611.25927) 研究世界模型如何更快地做规划，同时保持任务成功率。
 
-📬 [Homepage](https://sydelora.github.io/) · [Email](mailto:sydelora@163.com) · [Hugging Face](https://huggingface.co/Sofilyzia)
+📬 [Homepage](https://sydeloria.github.io/) · [Email](mailto:sydeloria@163.com) · [Hugging Face](https://huggingface.co/Sofilyzia)
